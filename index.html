@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saied Abdelhady · Computer Engineer, Applied AI</title>
+<meta name="description" content="Saied Abdelhady, computer engineer building applied computer-vision and AI products.">
+<style>
+:root{--bg:#fafaf9;--text:#1c1917;--muted:#57534e;--line:#e7e5e4;--accent:#4f46e5;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0c0a09;--text:#fafaf9;--muted:#a8a29e;--line:#292524;--accent:#818cf8;--card:#1c1917}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+main{max-width:720px;margin:0 auto;padding:72px 24px 48px}
+h1{font-size:2.4rem;line-height:1.2;letter-spacing:-.02em}
+.role{color:var(--accent);font-weight:600;margin-top:8px}
+.bio{color:var(--muted);margin-top:20px;font-size:1.08rem}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.links a{color:var(--text);text-decoration:none;font-weight:500;border:1px solid var(--line);border-radius:8px;padding:8px 14px}
+.links a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:64px}
+h2{font-size:.85rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:20px}
+.project{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;margin-bottom:16px}
+.project h3{font-size:1.15rem}
+.project p{color:var(--muted);margin-top:8px}
+.project ul{color:var(--muted);margin:10px 0 0 20px}
+.stats{display:flex;flex-wrap:wrap;gap:20px;margin-top:16px}
+.stats div{font-size:.85rem;color:var(--muted)}
+.stats b{display:block;font-size:1.3rem;color:var(--text)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tags span{font-size:.8rem;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--muted)}
+.project a{color:var(--accent);text-decoration:none;font-weight:500}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skills span{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 12px}
+footer{margin-top:80px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Saied Abdelhady</h1>
+<p class="role">Computer Engineer · Applied AI</p>
+<p class="bio">I'm a computer engineer (class of 2026) who builds practical AI products, mostly real-time computer vision. I also founded and run Logarizm, an online academy that prepares students for engineering equivalency exams, so I care about products real people use every day.</p>
+<div class="links">
+<a href="https://www.linkedin.com/in/saied-abdelhady-49880726b/" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://github.com/saiedoooooo" target="_blank" rel="noopener">GitHub</a>
+</div>
+</header>
+
+<section>
+<h2>Projects</h2>
+
+<div class="project">
+<h3>Smart Pillbox: vision-based medication-intake verification</h3>
+<p>Smart pillboxes usually log a dose when a compartment opens, which says nothing about whether the pill was swallowed. This system uses one RGB camera to follow a specific pill from hand to mouth, then requires an open, empty mouth before it confirms the dose. Every decision is explainable and saved with an evidence frame.</p>
+<ul>
+<li>Pill detector: YOLOv8n fine-tuned on a dataset I collected and labeled myself (281 images, 677 after augmentation)</li>
+<li>Pill tracking with ByteTrack and face/hand landmarks with MediaPipe, so an empty hand at the mouth doesn't count</li>
+<li>Anti-spoofing state machine: scale-normalised geometry, depth gating and two-factor "empty mouth" confirmation</li>
+</ul>
+<div class="stats">
+<div><b>95.9%</b>precision</div>
+<div><b>92.3%</b>mAP@0.5</div>
+<div><b>~39 FPS</b>on 1080p input</div>
+</div>
+<div class="tags"><span>Python</span><span>YOLOv8</span><span>ByteTrack</span><span>MediaPipe</span><span>Computer Vision</span></div>
+<p>Started as the AI module of my graduation project (ESP32-CAM hardware and a web platform for doctors and patients). I'm now rebuilding it from scratch in public: <a href="https://github.com/saiedoooooo/pill-intake-verifier" target="_blank" rel="noopener">pill-intake-verifier</a>.</p>
+</div>
+
+<div class="project">
+<h3>Logarizm Academy</h3>
+<p>Founded and run an online academy for engineering equivalency-exam prep: recorded courses, weekly live sessions and a team across five roles. Built its internal admin system for students, subscriptions, payments and team tasks.</p>
+<div class="tags"><span>Product</span><span>Team leadership</span><span>TypeScript</span><span>EdTech</span></div>
+</div>
+</section>
+
+<section>
+<h2>Skills</h2>
+<div class="skills">
+<span>Python</span><span>Computer Vision</span><span>Deep Learning</span><span>PyTorch / Ultralytics</span><span>Java</span><span>SQL</span><span>TypeScript</span><span>HTML / CSS</span>
+</div>
+</section>
+
+<footer>© 2026 Saied Abdelhady · saied.dev</footer>
+</main>
+</body>
+</html>
